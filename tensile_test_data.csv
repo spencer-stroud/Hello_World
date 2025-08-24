@@ -1,0 +1,7 @@
+Material,Test_Number,Load_N,Displacement_mm,Stress_MPa
+Steel,1,1000,0.5,200
+Steel,2,1500,0.8,300
+Aluminum,1,800,1.2,160
+Aluminum,2,1200,1.8,240
+Titanium,1,2000,0.3,400
+Titanium,2,2500,0.4,500
